@@ -1,0 +1,49 @@
+/* Movie Loader Animation */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+.loader {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #ff4081 0 90deg, #23274a 90deg 180deg, #00ffe7 180deg 270deg, #ff4081 270deg 360deg);
+  position: relative;
+  animation: spin-cinema 1s linear infinite;
+  box-shadow: 0 0 24px #ff4081aa, 0 0 32px #00ffe755;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.loader::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #181c2b;
+  box-shadow: 0 0 8px #00ffe7;
+  z-index: 2;
+}
+.loader::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff4081;
+  box-shadow: 0 0 8px #ff4081, 0 0 16px #00ffe7;
+  z-index: 3;
+}
+@keyframes spin-cinema {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

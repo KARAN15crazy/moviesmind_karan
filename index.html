@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--</link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+    <title>Movie App</title>
+</head>
+<body>
+
+        <header>
+        <div class="logo left-logo">Moviesmind</div>
+        <!-- Wishlist Icon Button -->
+        <button id="wishlist-btn" class="wishlist-btn" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" stroke="#ff4081" stroke-width="2" fill="#fff"/>
+            </svg>
+        </button>
+        <!-- Wishlist Toggle Switch -->
+        <label class="wishlist-toggle-switch">
+            <input type="checkbox" id="wishlist-toggle">
+            <span class="slider"></span>
+        </label>
+        <form id="form" style="display:none;" class="center-form">
+            <input type="text" id="search" class="search" placeholder="Search">
+            <button type="submit" class="search-btn" aria-label="Search">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <circle cx="11" cy="11" r="8" stroke-width="2"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" stroke-width="2"/>
+                </svg>
+            </button>
+        <!-- The search form is hidden by default and shown after clicking Show Movies -->
+        </form>
+        </header>
+
+        <!-- Wishlist Modal Preview -->
+        <div id="wishlist-modal" class="wishlist-modal" style="display:none;">
+            <div class="wishlist-modal-content">
+                <span class="close-wishlist-modal" id="close-wishlist-modal">&times;</span>
+                <h2>My Wishlist</h2>
+                <div id="wishlist-list" class="wishlist-list"></div>
+            </div>
+        </div>
+
+        <section class="about-section" id="about-section">
+                <h1>Welcome to Moviesmind!</h1>
+                <p>Discover trending movies, search your favorites, and explore details with a beautiful UI. This web app is designed for movie lovers who want a simple and fast way to find great films.</p>
+                <div class="developer-info">
+                        <h2>About the Developer</h2>
+                        <p>Created by <strong>Karan</strong>, a passionate web developer who loves movies and building interactive web experiences. 
+                            Connect on <a href="https://www.instagram.com/karan_15_crazy?igsh=MTB0ODg1YzkwOG9tOQ==" target="_blank">Instagram</a>.</p>  </div>
+                <!-- <button class="show-movies-btn" id="show-movies-btn">Show Movies</button> -->
+
+                <a href="newfile.html"> </a>
+                <button  class="show-movies-btn" id="show-movies-btn">Show Movies </button>
+        </section>
+
+        <main id="main" style="display:none;"></main>
+    <button class="feedback-btn" id="feedback-btn" style="display:none;">Feedback</button>
+    <!-- Feedback Modal -->
+    <div class="feedback-modal" id="feedback-modal" style="display:none;">
+        <div class="feedback-modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+
+
+
+
+
+            <h2>Feedback</h2>
+
+
+
+
+<!-- 
+            <form class="feedback-form"> -->
+
+<form class="feedback-form"  action="https://api.web3forms.com/submit"   method="POST">
+    <input type="hidden" name="access_key" value="35bb1371-cd40-4795-973d-89d403640758">
+    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+    <input type="text" id="feedback-name" name="name" placeholder="Name" required>
+    <input type="email" id="feedback-email" name="email" placeholder="Email" required>
+    <textarea id="feedback-subject" name="message" placeholder="Message" required></textarea>
+    <button type="submit" class="submit-feedback">Submit</button>
+    <div id="feedback-success" class="feedback-success" style="display:none;"></div>
+</form>
+        </div>
+    </div>
+        <script src="script.js"></script>
+        
+</body>
+</html>
+
